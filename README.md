@@ -1,4 +1,6 @@
-## Delivrables :
+## 📁 Repository Structure
+
+```text
 networking-practices/
 ├── README.md
 ├── baseline/
@@ -25,4 +27,4 @@ networking-practices/
 └── events/ (optional - bonus)
     ├── event1_photos/
     ├── event2_photos/
-    └── certificates/ 
+    └── certificates/
